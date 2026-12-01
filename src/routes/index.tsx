@@ -6,7 +6,7 @@ import reinigungImg from "@/assets/leistung-reinigung.jpg";
 import entruempelungImg from "@/assets/leistung-entruempelung.jpg";
 import transportImg from "@/assets/leistung-transport.jpg";
 import abbruchImg from "@/assets/leistung-abbruch.jpg";
-import innenausbauImg from "@/assets/leistung-innenausbau.jpg";
+import innenausbauImg from "@/assets/leistung-innenausbau-2.jpg";
 import fertigImg from "@/assets/fertig-projekt.jpg";
 
 export const Route = createFileRoute("/")({
@@ -60,10 +60,10 @@ const services = [
   },
   {
     title: "Innenausbau/Sanierung",
-    slogan: "Vom Grundriss bis zur letzten Steckdose – innen komplett neu.",
+    slogan: "Vom Rohbau zum Wohntraum: Wir packen Ihren Umbau an.",
     text: "Trockenbau, Böden, Malerarbeiten und alte Leitungen: wir bauen Innenräume neu und übergeben sie bezugsfertig.",
     img: innenausbauImg,
-    alt: "Handwerker montiert eine Gipskartonplatte an eine Innenwand in einem hellen, renovierten Raum",
+    alt: "Handwerker streicht mit einer Rolle eine Wand in einem hellen Raum, neuer Holzboden teils verlegt",
     wide: true,
   },
 ];
