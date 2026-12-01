@@ -7,7 +7,7 @@
 - Im Browser geprüft (fünf Kacheln, alle Fotos laden, keine Fehler)
 - Abriss-Kachel durch Innenausbau/Sanierung ersetzt (eigenes Foto, eigener Slogan)
 - Impressum und Datenschutz als eigene Seiten im Footer ergänzt; Links auf Start- und Kontaktseite bei Desktop- und Mobilbreite geprüft, keine Laufzeitfehler, acht Formular-Tests bestanden
+- Betreiberangaben eingetragen: RKE Dienstleistungen UG, Friedenstraße 6, 32105 Bad Salzuflen, Tel. 0160 90375017 – in Impressum, Datenschutz und auf der Kontaktseite
 
 ## Offen
-- Rechtlichen Betreiber, Rechtsform und weitere zutreffende Pflichtangaben für die Rechtstexte nachreichen; E-Mail-Anbieter und Rechtsgrundlage externer Schriftarten vor Veröffentlichung klären
-- Telefon und Adresse von RKE-Service nachreichen -> dann "Folgt in Kürze" ersetzen
+- Vertretungsberechtigte/Geschäftsführer, Registereintrag und Umsatzsteuer-Identifikationsnummer für das Impressum nachreichen; E-Mail-Anbieter und Rechtsgrundlage externer Schriftarten vor Veröffentlichung klären

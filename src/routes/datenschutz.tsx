@@ -26,11 +26,11 @@ function Datenschutz() {
       <article className="mx-auto w-full max-w-3xl px-6 py-14 md:py-20">
         <p className="text-sm font-semibold text-accent">RKE-Service</p>
         <h1 className="mt-2 text-4xl font-bold text-primary">Datenschutz</h1>
-        <p className="mt-6 border-l-4 border-accent bg-muted px-4 py-3 text-sm leading-relaxed">Entwurf: Die Angaben zum rechtlichen Verantwortlichen und dessen Anschrift fehlen noch. Vor der Veröffentlichung sind diese Hinweise einschließlich der Rechtsgrundlagen und möglicher Übermittlungen in Drittländer rechtlich zu prüfen.</p>
+        <p className="mt-6 border-l-4 border-accent bg-muted px-4 py-3 text-sm leading-relaxed">Entwurf: Die Angaben zum Verantwortlichen sind ergänzt. Vor der Veröffentlichung sind diese Hinweise einschließlich der Rechtsgrundlagen und möglicher Übermittlungen in Drittländer rechtlich zu prüfen.</p>
 
         <section className={sectionCls}>
           <h2 className={headingCls}>1. Verantwortlicher und Kontakt</h2>
-          <p>RKE-Service – Bau &amp; Dienstleistungen aller Art<br />Rechtlicher Verantwortlicher: Folgt in Kürze<br />Anschrift: Folgt in Kürze<br />Telefon: Folgt in Kürze</p>
+          <p>RKE Dienstleistungen UG (haftungsbeschränkt)<br />Anschrift: Friedenstraße 6, 32105 Bad Salzuflen<br />Telefon: 0160 90375017<br />E-Mail: info@rke-service.de</p>
           <p>Bei Fragen zum Datenschutz erreichen Sie uns unter <a className={linkCls} href="mailto:info@rke-service.de">info@rke-service.de</a>. Weitere Anbieterangaben finden Sie im <Link className={linkCls} to="/impressum">Impressum</Link>.</p>
         </section>
 

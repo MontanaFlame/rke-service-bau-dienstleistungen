@@ -53,11 +53,19 @@ function Kontakt() {
             </div>
             <div>
               <dt className="text-sm font-semibold text-accent">Telefon</dt>
-              <dd className="mt-1 text-lg text-muted-foreground">Folgt in Kürze</dd>
+              <dd className="mt-1 text-lg">
+                <a href="tel:+4916090375017" className="hover:text-accent">
+                  0160 90375017
+                </a>
+              </dd>
             </div>
             <div>
               <dt className="text-sm font-semibold text-accent">Adresse</dt>
-              <dd className="mt-1 text-lg text-muted-foreground">Folgt in Kürze</dd>
+              <dd className="mt-1 text-lg">
+                Friedenstraße 6
+                <br />
+                32105 Bad Salzuflen
+              </dd>
             </div>
           </dl>
         </div>
