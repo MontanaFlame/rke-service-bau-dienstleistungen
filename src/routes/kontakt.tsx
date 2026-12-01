@@ -8,6 +8,8 @@ export const Route = createFileRoute("/kontakt")({
   head: () => ({
     meta: [
       { title: "Kontakt – RKE-Service Bau & Dienstleistungen aller Art" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       {
         name: "description",
         content: "Kontakt und Terminbuchung für ein unverbindliches Angebot.",

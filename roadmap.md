@@ -6,6 +6,8 @@
 - Meta-Beschreibung der Startseite an die neuen Leistungen angepasst
 - Im Browser geprüft (fünf Kacheln, alle Fotos laden, keine Fehler)
 - Abriss-Kachel durch Innenausbau/Sanierung ersetzt (eigenes Foto, eigener Slogan)
+- Impressum und Datenschutz als eigene Seiten im Footer ergänzt; Links auf Start- und Kontaktseite bei Desktop- und Mobilbreite geprüft, keine Laufzeitfehler, acht Formular-Tests bestanden
 
 ## Offen
+- Rechtlichen Betreiber, Rechtsform und weitere zutreffende Pflichtangaben für die Rechtstexte nachreichen; E-Mail-Anbieter und Rechtsgrundlage externer Schriftarten vor Veröffentlichung klären
 - Telefon und Adresse von RKE-Service nachreichen -> dann "Folgt in Kürze" ersetzen

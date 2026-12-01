@@ -26,7 +26,11 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <footer className="bg-primary text-primary-foreground">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-8 text-sm">
           <span>© {new Date().getFullYear()} RKE-Service – Bau & Dienstleistungen aller Art</span>
-          <Link to="/kontakt" className="text-accent hover:underline">Kontakt aufnehmen</Link>
+          <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-3">
+            <Link to="/kontakt" className="text-accent hover:underline">Kontakt aufnehmen</Link>
+            <Link to="/impressum" className="hover:underline">Impressum</Link>
+            <Link to="/datenschutz" className="hover:underline">Datenschutz</Link>
+          </nav>
         </div>
       </footer>
     </div>

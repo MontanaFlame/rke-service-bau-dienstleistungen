@@ -13,6 +13,8 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "RKE-Service – Bau & Dienstleistungen aller Art" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       {
         name: "description",
         content:

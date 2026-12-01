@@ -30,3 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Header logo is the inline SVG `src/components/RkeLogo.tsx` (traced from the original upload, fill=currentColor), not an image file — image versions repeatedly displayed poorly for the user.
+- Legal pages use dedicated /impressum and /datenschutz leaf routes linked in SiteShell; keep their privacy disclosures aligned with actual services and publish settings so each page is independently accessible.
