@@ -6,7 +6,7 @@ import reinigungImg from "@/assets/leistung-reinigung.jpg";
 import entruempelungImg from "@/assets/leistung-entruempelung.jpg";
 import transportImg from "@/assets/leistung-transport.jpg";
 import abbruchImg from "@/assets/leistung-abbruch.jpg";
-import abrissImg from "@/assets/leistung-abriss.jpg";
+import innenausbauImg from "@/assets/leistung-innenausbau.jpg";
 import fertigImg from "@/assets/fertig-projekt.jpg";
 
 export const Route = createFileRoute("/")({
@@ -16,13 +16,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Reinigung, Entrümpelung, Transport, Abbruch und Abriss – zuverlässig aus einer Hand.",
+          "Reinigung, Entrümpelung, Transport, Abbruch und Innenausbau – zuverlässig aus einer Hand.",
       },
       { property: "og:title", content: "RKE-Service – Bau & Dienstleistungen aller Art" },
       {
         property: "og:description",
         content:
-          "Reinigung, Entrümpelung, Transport, Abbruch und Abriss – zuverlässig aus einer Hand.",
+          "Reinigung, Entrümpelung, Transport, Abbruch und Innenausbau – zuverlässig aus einer Hand.",
       },
     ],
   }),
@@ -59,11 +59,11 @@ const services = [
     alt: "Arbeiter mit Helm und Staubmaske stemmt eine Innenwand auf",
   },
   {
-    title: "Abriss",
-    slogan: "Vom Haus zur freien Fläche – in einem Zug.",
-    text: "Gebäude, Garagen und Anbauten werden komplett abgerissen, das Grundstück leer und sauber übergeben.",
-    img: abrissImg,
-    alt: "Bagger mit Abbruchhammer reißt die Außenwand eines alten Hauses ab",
+    title: "Innenausbau/Sanierung",
+    slogan: "Vom Grundriss bis zur letzten Steckdose – innen komplett neu.",
+    text: "Trockenbau, Böden, Malerarbeiten und alte Leitungen: wir bauen Innenräume neu und übergeben sie bezugsfertig.",
+    img: innenausbauImg,
+    alt: "Handwerker montiert eine Gipskartonplatte an eine Innenwand in einem hellen, renovierten Raum",
     wide: true,
   },
 ];
